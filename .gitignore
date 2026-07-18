@@ -1,0 +1,18 @@
+# Configuracion local y credenciales
+Sistema/conexion.php
+.env
+.env.*
+!.env.example
+
+# Herramientas locales de migracion
+Sistema/asd.php
+
+# Archivos temporales, dependencias y editores
+vendor/
+node_modules/
+*.log
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
